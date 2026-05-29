@@ -1,0 +1,208 @@
+/* =========================
+   PAGE
+========================= */
+
+.clients-page {
+  padding: 30px;
+  min-height: 100vh;
+  background: #07051b;
+  color: white;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.clients-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.clients-header h1 {
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.clients-header p {
+  color: #b0b0d0;
+}
+
+/* =========================
+   SEARCH BOX
+========================= */
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  background: rgba(255, 255, 255, 0.06);
+
+  padding: 12px 16px;
+  border-radius: 12px;
+
+  width: 280px;
+
+  border: 1px solid rgba(139, 92, 246, 0.2);
+}
+
+.search-box input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  width: 100%;
+}
+
+.search-box svg {
+  color: #8b5cf6;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.table-container {
+  overflow-x: auto;
+
+  background: rgba(255, 255, 255, 0.04);
+
+  border-radius: 20px;
+  padding: 20px;
+
+  border: 1px solid rgba(139, 92, 246, 0.15);
+}
+
+.clients-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.clients-table thead {
+  background: rgba(139, 92, 246, 0.08);
+}
+
+.clients-table th {
+  padding: 16px;
+  text-align: left;
+  color: #c7c7ff;
+  font-size: 14px;
+}
+
+.clients-table td {
+  padding: 18px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.clients-table tr:hover {
+  background: rgba(139, 92, 246, 0.05);
+}
+
+/* =========================
+   CLIENT INFO
+========================= */
+
+.client-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #8b5cf6,
+    #4c1d95
+  );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: bold;
+}
+
+/* =========================
+   ICON TEXT
+========================= */
+
+.icon-text {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #d6d6f5;
+}
+
+.icon-text svg {
+  color: #8b5cf6;
+}
+
+/* =========================
+   ACTIONS
+========================= */
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.message-btn,
+.view-btn {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+
+  cursor: pointer;
+  font-weight: 500;
+
+  transition: 0.3s;
+}
+
+.message-btn {
+  background: rgba(139, 92, 246, 0.15);
+  color: #c7b6ff;
+}
+
+.message-btn:hover {
+  background: rgba(139, 92, 246, 0.25);
+}
+
+.view-btn {
+  background: linear-gradient(
+    135deg,
+    #8b5cf6,
+    #6d28d9
+  );
+
+  color: white;
+}
+
+.view-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.3);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+  .clients-header {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+}

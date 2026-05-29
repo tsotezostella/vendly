@@ -1,0 +1,289 @@
+/* =========================
+   ADMIN STORES PAGE
+========================= */
+
+.admin-stores {
+  padding: 30px;
+  color: white;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.stores-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 30px;
+}
+
+.stores-header h1 {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.stores-header p {
+  color: #94a3b8;
+}
+
+/* SEARCH */
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  background: rgba(255,255,255,0.05);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  padding: 12px 16px;
+
+  border-radius: 14px;
+}
+
+.search-box input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+}
+
+/* =========================
+   STATS
+========================= */
+
+.stores-stats {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px,1fr));
+
+  gap: 24px;
+
+  margin-bottom: 35px;
+}
+
+.store-stat-card {
+  background: rgba(17,24,39,0.95);
+
+  border-radius: 22px;
+
+  padding: 24px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  border: 1px solid rgba(255,255,255,0.06);
+
+  transition: 0.3s;
+}
+
+.store-stat-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ICONS */
+
+.stat-icon {
+  width: 60px;
+  height: 60px;
+
+  border-radius: 18px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 24px;
+}
+
+.stat-icon.total {
+  background: rgba(124,58,237,0.2);
+  color: #a78bfa;
+}
+
+.stat-icon.active {
+  background: rgba(34,197,94,0.2);
+  color: #4ade80;
+}
+
+.stat-icon.inactive {
+  background: rgba(239,68,68,0.2);
+  color: #f87171;
+}
+
+/* =========================
+   TABLE CARD
+========================= */
+
+.stores-table-card {
+  background: rgba(17,24,39,0.95);
+
+  border-radius: 24px;
+
+  padding: 24px;
+
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* TOP */
+
+.table-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 24px;
+}
+
+.table-top button {
+  border: none;
+
+  padding: 12px 18px;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #7c3aed,
+    #4f46e5
+  );
+
+  color: white;
+
+  cursor: pointer;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: rgba(255,255,255,0.04);
+}
+
+th,
+td {
+  padding: 18px;
+  text-align: left;
+}
+
+th {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+tbody tr {
+  border-top: 1px solid rgba(255,255,255,0.06);
+
+  transition: 0.3s;
+}
+
+tbody tr:hover {
+  background: rgba(255,255,255,0.03);
+}
+
+/* STATUS */
+
+.store-status {
+  padding: 7px 14px;
+
+  border-radius: 999px;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.store-status.active {
+  background: rgba(34,197,94,0.18);
+  color: #4ade80;
+}
+
+.store-status.inactive {
+  background: rgba(239,68,68,0.18);
+  color: #f87171;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.view-btn,
+.delete-btn {
+  width: 38px;
+  height: 38px;
+
+  border: none;
+  border-radius: 12px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.view-btn {
+  background: rgba(59,130,246,0.15);
+  color: #60a5fa;
+}
+
+.view-btn:hover {
+  background: rgba(59,130,246,0.3);
+}
+
+.delete-btn {
+  background: rgba(239,68,68,0.15);
+  color: #f87171;
+}
+
+.delete-btn:hover {
+  background: rgba(239,68,68,0.3);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+  .stores-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 700px) {
+
+  .stores-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .table-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
